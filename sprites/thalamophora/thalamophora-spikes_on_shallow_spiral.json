@@ -1,0 +1,14 @@
+{
+  "id": "thalamophora-spikes_on_shallow_spiral",
+  "nome": "spikes on shallow spiral",
+  "grupo": "thalamophora",
+  "perfil": "foraminifero",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 18,
+  "fps": 2.667,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "thalamophora/thalamophora-spikes_on_shallow_spiral.webp"
+}

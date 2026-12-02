@@ -1,0 +1,14 @@
+{
+  "id": "blastoidea-fat_five_star_with_mouth_hole",
+  "nome": "fat five star with mouth hole",
+  "grupo": "blastoidea",
+  "perfil": "teca",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 14,
+  "fps": 3.429,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "blastoidea/blastoidea-fat_five_star_with_mouth_hole.webp"
+}

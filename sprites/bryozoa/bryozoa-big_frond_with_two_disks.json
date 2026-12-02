@@ -1,0 +1,14 @@
+{
+  "id": "bryozoa-big_frond_with_two_disks",
+  "nome": "big frond with two disks",
+  "grupo": "bryozoa",
+  "perfil": "briozoario",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 14,
+  "fps": 3.429,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "bryozoa/bryozoa-big_frond_with_two_disks.webp"
+}

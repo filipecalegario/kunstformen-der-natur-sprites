@@ -1,0 +1,14 @@
+{
+  "id": "lichenes-scaly_branches",
+  "nome": "scaly branches",
+  "grupo": "lichenes",
+  "perfil": "liquen_ereto",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 10,
+  "fps": 4.8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "lichenes/lichenes-scaly_branches.webp"
+}

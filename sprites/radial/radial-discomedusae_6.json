@@ -1,0 +1,14 @@
+{
+  "id": "radial-discomedusae_6",
+  "nome": "discomedusae 6",
+  "grupo": "radial",
+  "perfil": "medusa",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 8,
+  "fps": 6,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "radial/radial-discomedusae_6.webp"
+}

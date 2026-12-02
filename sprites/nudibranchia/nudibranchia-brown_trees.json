@@ -1,0 +1,14 @@
+{
+  "id": "nudibranchia-brown_trees",
+  "nome": "brown trees",
+  "grupo": "nudibranchia",
+  "perfil": "lesma",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 8,
+  "fps": 6,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "nudibranchia/nudibranchia-brown_trees.webp"
+}

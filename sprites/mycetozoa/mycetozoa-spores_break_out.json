@@ -1,0 +1,14 @@
+{
+  "id": "mycetozoa-spores_break_out",
+  "nome": "spores break out",
+  "grupo": "mycetozoa",
+  "perfil": "ameba",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 12,
+  "fps": 4,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "mycetozoa/mycetozoa-spores_break_out.webp"
+}

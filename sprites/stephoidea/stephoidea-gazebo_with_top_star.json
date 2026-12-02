@@ -1,0 +1,14 @@
+{
+  "id": "stephoidea-gazebo_with_top_star",
+  "nome": "gazebo with top star",
+  "grupo": "stephoidea",
+  "perfil": "radiolario",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 16,
+  "fps": 3,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "stephoidea/stephoidea-gazebo_with_top_star.webp"
+}

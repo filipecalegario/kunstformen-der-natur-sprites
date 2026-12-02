@@ -1,0 +1,14 @@
+{
+  "id": "cystoidea-side_view_with_spike_and_eye",
+  "nome": "side view with spike and eye",
+  "grupo": "cystoidea",
+  "perfil": "teca",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 14,
+  "fps": 3.429,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "cystoidea/cystoidea-side_view_with_spike_and_eye.webp"
+}

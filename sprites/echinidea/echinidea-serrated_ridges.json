@@ -1,0 +1,14 @@
+{
+  "id": "echinidea-serrated_ridges",
+  "nome": "serrated ridges",
+  "grupo": "echinidea",
+  "perfil": "espinho",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 10,
+  "fps": 4.8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "echinidea/echinidea-serrated_ridges.webp"
+}

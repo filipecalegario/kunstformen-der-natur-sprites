@@ -1,0 +1,14 @@
+{
+  "id": "discoidea-eight_lobes",
+  "nome": "eight lobes",
+  "grupo": "discoidea",
+  "perfil": "radiolario",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 16,
+  "fps": 3,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "discoidea/discoidea-eight_lobes.webp"
+}

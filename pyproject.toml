@@ -1,0 +1,15 @@
+[project]
+name = "kunstformen-sprites"
+version = "0.1.0"
+description = "Animated sprites from Ernst Haeckel's Kunstformen der Natur (alpha mattes by Scott Draves)"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "pillow",
+  "opencv-python-headless",
+  "scikit-image",
+]
+
+[tool.uv]
+package = false

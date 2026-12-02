@@ -1,0 +1,14 @@
+{
+  "id": "blastoidea-curved_torpedo",
+  "nome": "curved torpedo",
+  "grupo": "blastoidea",
+  "perfil": "teca",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 14,
+  "fps": 3.429,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "blastoidea/blastoidea-curved_torpedo.webp"
+}

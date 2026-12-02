@@ -1,0 +1,14 @@
+{
+  "id": "acanthametra-core_with_pipes_and_spikes",
+  "nome": "core with pipes and spikes",
+  "grupo": "acanthametra",
+  "perfil": "radiolario",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 16,
+  "fps": 3,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "acanthametra/acanthametra-core_with_pipes_and_spikes.webp"
+}

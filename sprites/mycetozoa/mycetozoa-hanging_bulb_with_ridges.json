@@ -1,0 +1,14 @@
+{
+  "id": "mycetozoa-hanging_bulb_with_ridges",
+  "nome": "hanging bulb with ridges",
+  "grupo": "mycetozoa",
+  "perfil": "pedunculado_seco",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 10,
+  "fps": 4.8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "mycetozoa/mycetozoa-hanging_bulb_with_ridges.webp"
+}

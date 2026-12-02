@@ -1,0 +1,14 @@
+{
+  "id": "radial-cubomedusae_2",
+  "nome": "cubomedusae 2",
+  "grupo": "radial",
+  "perfil": "medusa",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 6,
+  "fps": 8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "radial/radial-cubomedusae_2.webp"
+}

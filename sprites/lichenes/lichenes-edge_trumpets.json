@@ -1,0 +1,14 @@
+{
+  "id": "lichenes-edge_trumpets",
+  "nome": "edge trumpets",
+  "grupo": "lichenes",
+  "perfil": "pedunculado_seco",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 10,
+  "fps": 4.8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "lichenes/lichenes-edge_trumpets.webp"
+}

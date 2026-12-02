@@ -1,0 +1,14 @@
+{
+  "id": "radial-anthromedusae_1",
+  "nome": "anthromedusae 1",
+  "grupo": "radial",
+  "perfil": "medusa",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 6,
+  "fps": 8,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "radial/radial-anthromedusae_1.webp"
+}

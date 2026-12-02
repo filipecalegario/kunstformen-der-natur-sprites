@@ -1,0 +1,14 @@
+{
+  "id": "platodes-knobby_end",
+  "nome": "knobby end",
+  "grupo": "platodes",
+  "perfil": "verme",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 5,
+  "fps": 9.6,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "platodes/platodes-knobby_end.webp"
+}

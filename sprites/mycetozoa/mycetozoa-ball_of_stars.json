@@ -1,0 +1,14 @@
+{
+  "id": "mycetozoa-ball_of_stars",
+  "nome": "ball of stars",
+  "grupo": "mycetozoa",
+  "perfil": "plasmodio",
+  "frames": 48,
+  "cols": 7,
+  "rows": 7,
+  "cell": 160,
+  "loopSeconds": 20,
+  "fps": 2.4,
+  "licenca": "CC BY-SA (alfa de Scott Draves, draves.org/pix/kdn; desenhos de Ernst Haeckel, domínio público)",
+  "image": "mycetozoa/mycetozoa-ball_of_stars.webp"
+}

@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "platodes-double_helix",
+  "worst": 0.0017604084147522226,
+  "worstFrame": 6,
+  "mean": 0.0003761593564963768,
+  "tris": 14768,
+  "verts": 7912
+ },
+ {
+  "id": "ophiodea-many_many_curly_tentacles",
+  "worst": 0.0017249706754985164,
+  "worstFrame": 9,
+  "mean": 0.0005130245928740568,
+  "tris": 20051,
+  "verts": 11135
+ },
+ {
+  "id": "bryozoa-palmate_branching_fronds",
+  "worst": 0.001607717041800643,
+  "worstFrame": 17,
+  "mean": 0.00018099522611045486,
+  "tris": 11984,
+  "verts": 6395
+ },
+ {
+  "id": "ophiodea-bouquet_of_plates",
+  "worst": 0.0014903129657228018,
+  "worstFrame": 2,
+  "mean": 0.00031776709656295343,
+  "tris": 11571,
+  "verts": 6068
+ },
+ {
+  "id": "echinidea-big_tentacles",
+  "worst": 0.001464986815118664,
+  "worstFrame": 3,
+  "mean": 0.000250825904020193,
+  "tris": 16734,
+  "verts": 9390
+ },
+ {
+  "id": "ophiodea-many_many_curly_tentacles_with_hole",
+  "worst": 0.0014394406744807733,
+  "worstFrame": 2,
+  "mean": 0.00036544224705658586,
+  "tris": 20051,
+  "verts": 11135
+ },
+ {
+  "id": "radial-narcomedusae_3",
+  "worst": 0.001368808281290102,
+  "worstFrame": 1,
+  "mean": 0.0001973590856549569,
+  "tris": 16969,
+  "verts": 9335
+ },
+ {
+  "id": "platodes-twins",
+  "worst": 0.0012412081092263137,
+  "worstFrame": 14,
+  "mean": 0.000298973280516887,
+  "tris": 12896,
+  "verts": 6858
+ },
+ {
+  "id": "radial-discomedusae_5",
+  "worst": 0.0010211027910142954,
+  "worstFrame": 15,
+  "mean": 0.0006669922592488996,
+  "tris": 20155,
+  "verts": 10522
+ },
+ {
+  "id": "siphonophorae-radial_view_with_hole",
+  "worst": 0.0007915149596327371,
+  "worstFrame": 2,
+  "mean": 0.00042332710287300247,
+  "tris": 17683,
+  "verts": 9499
+ },
+ {
+  "id": "stephoidea-double_egg_with_blades",
+  "worst": 0.000778755548633284,
+  "worstFrame": 20,
+  "mean": 0.00028675917336480665,
+  "tris": 20604,
+  "verts": 12151
+ },
+ {
+  "id": "bryozoa-double_palmate_fronds",
+  "worst": 0.0005349500713266762,
+  "worstFrame": 3,
+  "mean": 0.00020424749692326996,
+  "tris": 8660,
+  "verts": 4796
+ },
+ {
+  "id": "cystoidea-sun_with_tail",
+  "worst": 0.0004848719937936385,
+  "worstFrame": 19,
+  "mean": 0.00007361577566201348,
+  "tris": 13126,
+  "verts": 7269
+ },
+ {
+  "id": "cystoidea-virus_with_many_tentacles",
+  "worst": 0.00043946385409800046,
+  "worstFrame": 4,
+  "mean": 0.0000630822962780128,
+  "tris": 6431,
+  "verts": 3564
+ },
+ {
+  "id": "bryozoa-dove_fronds",
+  "worst": 0.0003776910487221453,
+  "worstFrame": 2,
+  "mean": 0.00003642303803652822,
+  "tris": 13189,
+  "verts": 7404
+ },
+ {
+  "id": "discoidea-eight_petals",
+  "worst": 0.00036097825106037363,
+  "worstFrame": 21,
+  "mean": 0.000037671243801157315,
+  "tris": 8169,
+  "verts": 4370
+ },
+ {
+  "id": "ophiodea-strawberry_with_many_mushrooms",
+  "worst": 0.00031648908112670115,
+  "worstFrame": 3,
+  "mean": 0.00008703206416715301,
+  "tris": 13377,
+  "verts": 7465
+ },
+ {
+  "id": "bryozoa-three_double_fronds",
+  "worst": 0.00026458526260087314,
+  "worstFrame": 12,
+  "mean": 0.000011024385941703048,
+  "tris": 13416,
+  "verts": 7121
+ },
+ {
+  "id": "cystoidea-nine_tentacles_and_tail",
+  "worst": 0.0002600780234070221,
+  "worstFrame": 17,
+  "mean": 0.00003230157438734994,
+  "tris": 5235,
+  "verts": 3046
+ },
+ {
+  "id": "platodes-four_way_fringe",
+  "worst": 0.00020401224073444407,
+  "worstFrame": 3,
+  "mean": 0.0000428004361616914,
+  "tris": 16593,
+  "verts": 8829
+ },
+ {
+  "id": "mycetozoa-sperm",
+  "worst": 0.00016711229946524063,
+  "worstFrame": 15,
+  "mean": 0.00000696301247771836,
+  "tris": 2902,
+  "verts": 1851
+ },
+ {
+  "id": "blastoidea-open_row_of_tentacles",
+  "worst": 0.00015457145065306437,
+  "worstFrame": 2,
+  "mean": 0.000022368260199255097,
+  "tris": 17772,
+  "verts": 9351
+ },
+ {
+  "id": "nudibranchia-yellow_feather_duster",
+  "worst": 0.00010605578534309046,
+  "worstFrame": 15,
+  "mean": 0.000004418991055962102,
+  "tris": 12516,
+  "verts": 6679
+ },
+ {
+  "id": "radial-leptomedusae_2",
+  "worst": 0.0000784375245117264,
+  "worstFrame": 11,
+  "mean": 0.0000032682301879886003,
+  "tris": 20230,
+  "verts": 11462
+ },
+ {
+  "id": "discoidea-branching_radiality",
+  "worst": 0.00007755545214828603,
+  "worstFrame": 5,
+  "mean": 0.000022379082749371846,
+  "tris": 18406,
+  "verts": 9993
+ },
+ {
+  "id": "acanthametra-big_two_spike_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7219,
+  "verts": 4088
+ },
+ {
+  "id": "acanthametra-core_with_pipes_and_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19140,
+  "verts": 10907
+ },
+ {
+  "id": "acanthametra-dipolar_central_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5079,
+  "verts": 2955
+ },
+ {
+  "id": "acanthametra-dipolar_with_wings",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5129,
+  "verts": 2868
+ },
+ {
+  "id": "acanthametra-eight_spikes_and_needles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18194,
+  "verts": 9895
+ },
+ {
+  "id": "acanthametra-eight_way_with_spikes_and_needles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18183,
+  "verts": 9895
+ },
+ {
+  "id": "acanthametra-filet_core_spikes_jaggies",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15148,
+  "verts": 8697
+ },
+ {
+  "id": "acanthametra-jack_with_four_meshes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15524,
+  "verts": 9181
+ },
+ {
+  "id": "ascidiae-aqua_nine_flower",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17383,
+  "verts": 8886
+ },
+ {
+  "id": "ascidiae-blue_burst_ahedron",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15728,
+  "verts": 8251
+ },
+ {
+  "id": "ascidiae-brown_eight_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11783,
+  "verts": 6055
+ },
+ {
+  "id": "ascidiae-cross_of_venus",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17972,
+  "verts": 9639
+ },
+ {
+  "id": "ascidiae-olive_pin_cushion_pink_fruff",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18691,
+  "verts": 10411
+ },
+ {
+  "id": "ascidiae-orange_ten_branch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20816,
+  "verts": 10775
+ },
+ {
+  "id": "ascidiae-paisley_egg",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18613,
+  "verts": 9547
+ },
+ {
+  "id": "ascidiae-pink_pin_cushion",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18553,
+  "verts": 9647
+ },
+ {
+  "id": "ascidiae-six_petal_baseball",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5462,
+  "verts": 2937
+ },
+ {
+  "id": "ascidiae-six_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6510,
+  "verts": 3411
+ },
+ {
+  "id": "ascidiae-tan_nine",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17537,
+  "verts": 9066
+ },
+ {
+  "id": "ascidiae-yellow_anenome",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10759,
+  "verts": 5584
+ },
+ {
+  "id": "blastoidea-ball",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8476,
+  "verts": 4402
+ },
+ {
+  "id": "blastoidea-ball_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22378,
+  "verts": 11526
+ },
+ {
+  "id": "blastoidea-caterpillar",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7612,
+  "verts": 3991
+ },
+ {
+  "id": "blastoidea-curved_torpedo",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9833,
+  "verts": 5088
+ },
+ {
+  "id": "blastoidea-fat_five_star_with_mouth_hole",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17338,
+  "verts": 8940
+ },
+ {
+  "id": "blastoidea-five_made_of_six",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20128,
+  "verts": 10310
+ },
+ {
+  "id": "blastoidea-geometric_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20209,
+  "verts": 10331
+ },
+ {
+  "id": "blastoidea-one_long_lobe",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4860,
+  "verts": 2578
+ },
+ {
+  "id": "blastoidea-open_with_tiled_surface",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14793,
+  "verts": 7686
+ },
+ {
+  "id": "blastoidea-scored_torpedo",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9404,
+  "verts": 4908
+ },
+ {
+  "id": "blastoidea-side_view",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13204,
+  "verts": 6852
+ },
+ {
+  "id": "blastoidea-side_view_pointed",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6290,
+  "verts": 3283
+ },
+ {
+  "id": "blastoidea-stars_within_stars",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19890,
+  "verts": 10180
+ },
+ {
+  "id": "blastoidea-tropedo_turtle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5226,
+  "verts": 2746
+ },
+ {
+  "id": "blastoidea-underview",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16008,
+  "verts": 8192
+ },
+ {
+  "id": "blastoidea-zippers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21709,
+  "verts": 11089
+ },
+ {
+  "id": "blastoidea-zippers_with_hole",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21497,
+  "verts": 11012
+ },
+ {
+  "id": "bryozoa-big_frond_with_two_disks",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7707,
+  "verts": 4109
+ },
+ {
+  "id": "bryozoa-egg_with_twenty_trees",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9613,
+  "verts": 5242
+ },
+ {
+  "id": "bryozoa-four_doublerow_fronds",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8713,
+  "verts": 4777
+ },
+ {
+  "id": "bryozoa-slug_with_fronds",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14812,
+  "verts": 7739
+ },
+ {
+  "id": "bryozoa-three_layer_egg_with_cilia",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12688,
+  "verts": 6551
+ },
+ {
+  "id": "bryozoa-worm_with_fronds",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7030,
+  "verts": 3846
+ },
+ {
+  "id": "cystoidea-ball_of_dots_pentabranch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21681,
+  "verts": 11075
+ },
+ {
+  "id": "cystoidea-big_frills",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 2935,
+  "verts": 1675
+ },
+ {
+  "id": "cystoidea-brain_ball",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12325,
+  "verts": 6338
+ },
+ {
+  "id": "cystoidea-four_tentacles_and_tail",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9667,
+  "verts": 5227
+ },
+ {
+  "id": "cystoidea-knobbled_surface",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20438,
+  "verts": 10459
+ },
+ {
+  "id": "cystoidea-leafy_paths",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17440,
+  "verts": 8935
+ },
+ {
+  "id": "cystoidea-multibranch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10476,
+  "verts": 5404
+ },
+ {
+  "id": "cystoidea-regular_pentabranch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21441,
+  "verts": 10973
+ },
+ {
+  "id": "cystoidea-side_view_with_spike_and_eye",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9165,
+  "verts": 4740
+ },
+ {
+  "id": "cystoidea-sliced_open",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22212,
+  "verts": 11345
+ },
+ {
+  "id": "cystoidea-star_ball",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9220,
+  "verts": 4760
+ },
+ {
+  "id": "cystoidea-turtle_shell",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14731,
+  "verts": 7573
+ },
+ {
+  "id": "desmidiea-double_jaggies_with_green_centers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9638,
+  "verts": 5178
+ },
+ {
+  "id": "desmidiea-double_triangle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6670,
+  "verts": 3671
+ },
+ {
+  "id": "desmidiea-eight_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6587,
+  "verts": 3777
+ },
+ {
+  "id": "desmidiea-eight_spikes_top_view",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6243,
+  "verts": 3654
+ },
+ {
+  "id": "desmidiea-green_diamond",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7512,
+  "verts": 4209
+ },
+ {
+  "id": "desmidiea-green_helix",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5003,
+  "verts": 2650
+ },
+ {
+  "id": "desmidiea-mirror_with_double_curves",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9177,
+  "verts": 4820
+ },
+ {
+  "id": "desmidiea-mirror_with_pink_dots",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8893,
+  "verts": 4663
+ },
+ {
+  "id": "desmidiea-notched_mirror_disk",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18268,
+  "verts": 9401
+ },
+ {
+  "id": "desmidiea-pickle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5790,
+  "verts": 3087
+ },
+ {
+  "id": "desmidiea-pink_fringe",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17804,
+  "verts": 9174
+ },
+ {
+  "id": "desmidiea-sixs_arms",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11688,
+  "verts": 6358
+ },
+ {
+  "id": "desmidiea-triangle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6960,
+  "verts": 3856
+ },
+ {
+  "id": "desmidiea-triple_double_hookers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20025,
+  "verts": 11261
+ },
+ {
+  "id": "desmidiea-white_jaggie_branches",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11899,
+  "verts": 6493
+ },
+ {
+  "id": "diatomea-axial_branch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5830,
+  "verts": 3036
+ },
+ {
+  "id": "diatomea-axial_stripes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6568,
+  "verts": 3408
+ },
+ {
+  "id": "diatomea-chain_of_antenna",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3311,
+  "verts": 1859
+ },
+ {
+  "id": "diatomea-chain_of_pills",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3080,
+  "verts": 1695
+ },
+ {
+  "id": "diatomea-claw_leaves",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12808,
+  "verts": 7264
+ },
+ {
+  "id": "diatomea-dipolar_ridges",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21026,
+  "verts": 10727
+ },
+ {
+  "id": "diatomea-eight_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21168,
+  "verts": 10803
+ },
+ {
+  "id": "diatomea-eight_star_suckers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22121,
+  "verts": 11398
+ },
+ {
+  "id": "diatomea-four_double_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5717,
+  "verts": 2971
+ },
+ {
+  "id": "diatomea-ladder",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5716,
+  "verts": 3023
+ },
+ {
+  "id": "diatomea-lemon_ridges",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10581,
+  "verts": 5506
+ },
+ {
+  "id": "diatomea-lightning_nodule",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6760,
+  "verts": 3499
+ },
+ {
+  "id": "diatomea-palms",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17609,
+  "verts": 9963
+ },
+ {
+  "id": "diatomea-square_with_cross",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 23670,
+  "verts": 12129
+ },
+ {
+  "id": "diatomea-striated_peanut",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11532,
+  "verts": 5965
+ },
+ {
+  "id": "diatomea-triangle_with_bolts",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19823,
+  "verts": 10157
+ },
+ {
+  "id": "diatomea-zipper",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6534,
+  "verts": 3455
+ },
+ {
+  "id": "diatomea2-big_ten",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24731,
+  "verts": 12593
+ },
+ {
+  "id": "diatomea2-dipole_radial",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8811,
+  "verts": 4557
+ },
+ {
+  "id": "diatomea2-double_labia",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7133,
+  "verts": 3710
+ },
+ {
+  "id": "diatomea2-double_row_x",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3702,
+  "verts": 1972
+ },
+ {
+  "id": "diatomea2-dual_double_stripe",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4265,
+  "verts": 2240
+ },
+ {
+  "id": "diatomea2-dual_onion_center_saddle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7788,
+  "verts": 4068
+ },
+ {
+  "id": "diatomea2-eight_holes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5267,
+  "verts": 2735
+ },
+ {
+  "id": "diatomea2-five_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13585,
+  "verts": 7037
+ },
+ {
+  "id": "diatomea2-four_circular_texture",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24251,
+  "verts": 12351
+ },
+ {
+  "id": "diatomea2-horny_square_dendrites",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11632,
+  "verts": 6116
+ },
+ {
+  "id": "diatomea2-long_comb",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3917,
+  "verts": 2104
+ },
+ {
+  "id": "diatomea2-long_striation",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3868,
+  "verts": 2094
+ },
+ {
+  "id": "diatomea2-oblong_crev",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13982,
+  "verts": 7180
+ },
+ {
+  "id": "diatomea2-quad_dots",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10533,
+  "verts": 5412
+ },
+ {
+  "id": "diatomea2-quad_holes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4637,
+  "verts": 2420
+ },
+ {
+  "id": "diatomea2-round_tri_two_dots",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11004,
+  "verts": 5654
+ },
+ {
+  "id": "diatomea2-stage",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8037,
+  "verts": 4220
+ },
+ {
+  "id": "diatomea2-stage_with_horns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8578,
+  "verts": 4600
+ },
+ {
+  "id": "diatomea2-tri_hex_dots",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8658,
+  "verts": 4535
+ },
+ {
+  "id": "diatomea2-tri_pod",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7526,
+  "verts": 3979
+ },
+ {
+  "id": "diatomea2-triangle_iris",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16454,
+  "verts": 8471
+ },
+ {
+  "id": "diatomea2-twenty-two",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 23996,
+  "verts": 12223
+ },
+ {
+  "id": "discoidea-big_four",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6307,
+  "verts": 3820
+ },
+ {
+  "id": "discoidea-butterfly",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11001,
+  "verts": 5958
+ },
+ {
+  "id": "discoidea-eight_lobes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8595,
+  "verts": 4644
+ },
+ {
+  "id": "discoidea-five_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16706,
+  "verts": 8854
+ },
+ {
+  "id": "discoidea-four_hole_diamond",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12397,
+  "verts": 7112
+ },
+ {
+  "id": "discoidea-six_lobed_lung",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11154,
+  "verts": 5968
+ },
+ {
+  "id": "discoidea-six_petals",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9385,
+  "verts": 4912
+ },
+ {
+  "id": "discoidea-spikes_and_tail",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7290,
+  "verts": 3919
+ },
+ {
+  "id": "discoidea-three_lobes_with_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3939,
+  "verts": 2145
+ },
+ {
+  "id": "discoidea-three_lobes_with_tail",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11515,
+  "verts": 6360
+ },
+ {
+  "id": "echinidea-barnacle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17939,
+  "verts": 9273
+ },
+ {
+  "id": "echinidea-cap",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3492,
+  "verts": 1905
+ },
+ {
+  "id": "echinidea-cross_section",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7923,
+  "verts": 4331
+ },
+ {
+  "id": "echinidea-dribbly_five_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24681,
+  "verts": 12598
+ },
+ {
+  "id": "echinidea-handle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3262,
+  "verts": 1815
+ },
+ {
+  "id": "echinidea-knobbly_disc",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24613,
+  "verts": 12542
+ },
+ {
+  "id": "echinidea-nipple",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 23664,
+  "verts": 12088
+ },
+ {
+  "id": "echinidea-radial_lace",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20636,
+  "verts": 11061
+ },
+ {
+  "id": "echinidea-serrated_ridges",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3999,
+  "verts": 2168
+ },
+ {
+  "id": "echinidea-thorn_stick",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 2412,
+  "verts": 1383
+ },
+ {
+  "id": "lichenes-branching_hexagonal_tubes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18373,
+  "verts": 10027
+ },
+ {
+  "id": "lichenes-branching_surface",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16140,
+  "verts": 8766
+ },
+ {
+  "id": "lichenes-edge_trumpets",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6027,
+  "verts": 3495
+ },
+ {
+  "id": "lichenes-frills_with_fruit",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21713,
+  "verts": 11129
+ },
+ {
+  "id": "lichenes-frilly_moon",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21032,
+  "verts": 10827
+ },
+ {
+  "id": "lichenes-fruity_branches",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16468,
+  "verts": 8489
+ },
+ {
+  "id": "lichenes-funnel_with_seeds",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6077,
+  "verts": 3413
+ },
+ {
+  "id": "lichenes-leafy_frilly",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18422,
+  "verts": 9441
+ },
+ {
+  "id": "lichenes-lobes_with_beans_and_fingers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7229,
+  "verts": 4045
+ },
+ {
+  "id": "lichenes-multi-umbrella",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5046,
+  "verts": 3050
+ },
+ {
+  "id": "lichenes-scaly_branches",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9524,
+  "verts": 5342
+ },
+ {
+  "id": "melethallia-black_red_hole_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19072,
+  "verts": 10404
+ },
+ {
+  "id": "melethallia-eight_white_red",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 2733,
+  "verts": 1589
+ },
+ {
+  "id": "melethallia-five_fourteen_twenty-eight",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4535,
+  "verts": 2416
+ },
+ {
+  "id": "melethallia-five_ten",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11486,
+  "verts": 6037
+ },
+ {
+  "id": "melethallia-four_eight_sixteen",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 2885,
+  "verts": 1579
+ },
+ {
+  "id": "melethallia-four_white_red_thorn",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3073,
+  "verts": 1648
+ },
+ {
+  "id": "melethallia-oblong_black_red_thorns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9550,
+  "verts": 4969
+ },
+ {
+  "id": "melethallia-one_five_black_red",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18903,
+  "verts": 9844
+ },
+ {
+  "id": "melethallia-one_five_ten_lightbulb",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16015,
+  "verts": 8315
+ },
+ {
+  "id": "melethallia-one_five_ten_sixteen",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20699,
+  "verts": 10971
+ },
+ {
+  "id": "melethallia-one_seven_face",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5870,
+  "verts": 3098
+ },
+ {
+  "id": "melethallia-three_seven_thirteen",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22994,
+  "verts": 11852
+ },
+ {
+  "id": "melethallia-two_six_black_red",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15575,
+  "verts": 8298
+ },
+ {
+  "id": "melethallia-two_six_black_red_horns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7700,
+  "verts": 4100
+ },
+ {
+  "id": "melethallia-two_six_crescent",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7348,
+  "verts": 3872
+ },
+ {
+  "id": "mycetozoa-ball_of_stars",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8381,
+  "verts": 4333
+ },
+ {
+  "id": "mycetozoa-ball_of_trails",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8677,
+  "verts": 4476
+ },
+ {
+  "id": "mycetozoa-big_morel",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11189,
+  "verts": 5917
+ },
+ {
+  "id": "mycetozoa-cluster_of_ovals",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13135,
+  "verts": 6818
+ },
+ {
+  "id": "mycetozoa-cross_section",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8481,
+  "verts": 4608
+ },
+ {
+  "id": "mycetozoa-flower_top",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6643,
+  "verts": 3567
+ },
+ {
+  "id": "mycetozoa-footballs",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11632,
+  "verts": 6218
+ },
+ {
+  "id": "mycetozoa-frills",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13061,
+  "verts": 7529
+ },
+ {
+  "id": "mycetozoa-geometric_top",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4619,
+  "verts": 2535
+ },
+ {
+  "id": "mycetozoa-hanging_bulb",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5121,
+  "verts": 2815
+ },
+ {
+  "id": "mycetozoa-hanging_bulb_with_ridges",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4682,
+  "verts": 2585
+ },
+ {
+  "id": "mycetozoa-helical_worm",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5128,
+  "verts": 2915
+ },
+ {
+  "id": "mycetozoa-hot_dogs",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12577,
+  "verts": 6515
+ },
+ {
+  "id": "mycetozoa-lacy_bud",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3260,
+  "verts": 1797
+ },
+ {
+  "id": "mycetozoa-phallicap",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4021,
+  "verts": 2194
+ },
+ {
+  "id": "mycetozoa-shroom_of_trails",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8887,
+  "verts": 4669
+ },
+ {
+  "id": "mycetozoa-spiky_worm",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8786,
+  "verts": 4886
+ },
+ {
+  "id": "mycetozoa-spores_break_out",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4389,
+  "verts": 2518
+ },
+ {
+  "id": "mycetozoa-twisted_stem",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6480,
+  "verts": 3468
+ },
+ {
+  "id": "nudibranchia-brown_trees",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10424,
+  "verts": 5613
+ },
+ {
+  "id": "nudibranchia-pink_leaves",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8739,
+  "verts": 4704
+ },
+ {
+  "id": "nudibranchia-red_fingers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6976,
+  "verts": 3774
+ },
+ {
+  "id": "nudibranchia-red_tipped_bunches",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11591,
+  "verts": 6222
+ },
+ {
+  "id": "nudibranchia-white_body",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7526,
+  "verts": 4057
+ },
+ {
+  "id": "nudibranchia-white_flowers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9840,
+  "verts": 5209
+ },
+ {
+  "id": "ophiodea-chunky_five_mouth",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22543,
+  "verts": 11658
+ },
+ {
+  "id": "ophiodea-knobbly_surface",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17387,
+  "verts": 9204
+ },
+ {
+  "id": "ophiodea-thorney_five_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17064,
+  "verts": 9026
+ },
+ {
+  "id": "ophiodea-two_spikey_legs",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11564,
+  "verts": 6138
+ },
+ {
+  "id": "platodes-claw_mouth",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10096,
+  "verts": 5528
+ },
+ {
+  "id": "platodes-cross_section",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22406,
+  "verts": 11454
+ },
+ {
+  "id": "platodes-cylinder",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3517,
+  "verts": 1860
+ },
+ {
+  "id": "platodes-external_orange",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19223,
+  "verts": 9837
+ },
+ {
+  "id": "platodes-four_snozzles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18569,
+  "verts": 9525
+ },
+ {
+  "id": "platodes-four_tentacles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6436,
+  "verts": 3773
+ },
+ {
+  "id": "platodes-frilly_tail",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4098,
+  "verts": 2252
+ },
+ {
+  "id": "platodes-knobby_end",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4985,
+  "verts": 2743
+ },
+ {
+  "id": "platodes-phallus_with_eyes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5976,
+  "verts": 3144
+ },
+ {
+  "id": "platodes-six_ports",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9142,
+  "verts": 4775
+ },
+ {
+  "id": "platodes-two_tail",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4285,
+  "verts": 2387
+ },
+ {
+  "id": "polycyttaria-barbed_wire_eyes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 26138,
+  "verts": 13777
+ },
+ {
+  "id": "polycyttaria-branching_horns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 23964,
+  "verts": 12337
+ },
+ {
+  "id": "polycyttaria-five_trumpets",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24558,
+  "verts": 12613
+ },
+ {
+  "id": "polycyttaria-octohedron",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9055,
+  "verts": 4813
+ },
+ {
+  "id": "polycyttaria-ring",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3091,
+  "verts": 1698
+ },
+ {
+  "id": "polycyttaria-six_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9764,
+  "verts": 5976
+ },
+ {
+  "id": "polycyttaria-sixteen_black_dot_tentacles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 23180,
+  "verts": 11903
+ },
+ {
+  "id": "polycyttaria-sphere_hole_tube",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10785,
+  "verts": 5725
+ },
+ {
+  "id": "polycyttaria-spikes_only",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7114,
+  "verts": 4508
+ },
+ {
+  "id": "polycyttaria-spikey_tubes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10978,
+  "verts": 5765
+ },
+ {
+  "id": "polycyttaria-ten_horn_egg",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21543,
+  "verts": 11166
+ },
+ {
+  "id": "polycyttaria-twelve_horns_and_holes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10194,
+  "verts": 5677
+ },
+ {
+  "id": "radial-anthromedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18471,
+  "verts": 9771
+ },
+ {
+  "id": "radial-anthromedusae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17883,
+  "verts": 9566
+ },
+ {
+  "id": "radial-arachnidea_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13982,
+  "verts": 7395
+ },
+ {
+  "id": "radial-ascomycetes_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16613,
+  "verts": 9554
+ },
+ {
+  "id": "radial-asteridae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10330,
+  "verts": 5439
+ },
+ {
+  "id": "radial-asteridae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13295,
+  "verts": 6942
+ },
+ {
+  "id": "radial-asteridae_3",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 2621,
+  "verts": 1405
+ },
+ {
+  "id": "radial-asteridae_4",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3470,
+  "verts": 1820
+ },
+ {
+  "id": "radial-campinariae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13769,
+  "verts": 7724
+ },
+ {
+  "id": "radial-cubomedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16355,
+  "verts": 8476
+ },
+ {
+  "id": "radial-cubomedusae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18358,
+  "verts": 9741
+ },
+ {
+  "id": "radial-discomedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17220,
+  "verts": 8859
+ },
+ {
+  "id": "radial-discomedusae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17002,
+  "verts": 8701
+ },
+ {
+  "id": "radial-discomedusae_3",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14617,
+  "verts": 7501
+ },
+ {
+  "id": "radial-discomedusae_4",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14713,
+  "verts": 7638
+ },
+ {
+  "id": "radial-discomedusae_6",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 24085,
+  "verts": 12307
+ },
+ {
+  "id": "radial-hepaticae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13179,
+  "verts": 7030
+ },
+ {
+  "id": "radial-leptomedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17375,
+  "verts": 9273
+ },
+ {
+  "id": "radial-narcomedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18060,
+  "verts": 9565
+ },
+ {
+  "id": "radial-narcomedusae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19331,
+  "verts": 9958
+ },
+ {
+  "id": "radial-narcomedusae_4",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13216,
+  "verts": 7197
+ },
+ {
+  "id": "radial-peromedusae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21158,
+  "verts": 10844
+ },
+ {
+  "id": "radial-peromedusae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 20191,
+  "verts": 10328
+ },
+ {
+  "id": "radial-platodes_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18783,
+  "verts": 9691
+ },
+ {
+  "id": "radial-platodes_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16175,
+  "verts": 8557
+ },
+ {
+  "id": "radial-siphoneae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17036,
+  "verts": 8955
+ },
+ {
+  "id": "radial-siphonophorae_1",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6325,
+  "verts": 3281
+ },
+ {
+  "id": "radial-siphonophorae_2",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6300,
+  "verts": 3265
+ },
+ {
+  "id": "radial-siphonophorae_4",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7485,
+  "verts": 3870
+ },
+ {
+  "id": "radial-siphonophorae_5",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7469,
+  "verts": 3862
+ },
+ {
+  "id": "siphonophorae-blue_frill_with_yellow_center",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 21260,
+  "verts": 11089
+ },
+ {
+  "id": "siphonophorae-brown_mouth_blue_branching_arms",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13395,
+  "verts": 7251
+ },
+ {
+  "id": "siphonophorae-eight_blue_arms",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12975,
+  "verts": 7007
+ },
+ {
+  "id": "siphonophorae-eight_slices",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6960,
+  "verts": 3624
+ },
+ {
+  "id": "siphonophorae-frilly_collar",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13918,
+  "verts": 7365
+ },
+ {
+  "id": "siphonophorae-hanging_mouth_with_many_urns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8480,
+  "verts": 4475
+ },
+ {
+  "id": "siphonophorae-hanging_mouth_with_urn_ring",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9434,
+  "verts": 4989
+ },
+ {
+  "id": "siphonophorae-radial_view",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17709,
+  "verts": 9510
+ },
+ {
+  "id": "siphonophorae-urn_cluster",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7156,
+  "verts": 3748
+ },
+ {
+  "id": "siphonophorae-white_marbles_with_red_handle",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11583,
+  "verts": 6124
+ },
+ {
+  "id": "spirobranchia-back_of_scallop",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7280,
+  "verts": 3778
+ },
+ {
+  "id": "spirobranchia-branchie_scallop",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7113,
+  "verts": 3703
+ },
+ {
+  "id": "spirobranchia-curl_ear_shell",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18973,
+  "verts": 9703
+ },
+ {
+  "id": "spirobranchia-deep_double_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16482,
+  "verts": 8474
+ },
+ {
+  "id": "spirobranchia-double_cone_spiral_shell",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15364,
+  "verts": 7885
+ },
+ {
+  "id": "spirobranchia-double_mouth_fountain",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 22057,
+  "verts": 11273
+ },
+ {
+  "id": "spirobranchia-edge_on_scallop",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5232,
+  "verts": 2743
+ },
+ {
+  "id": "spirobranchia-hairy_curly",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14698,
+  "verts": 7532
+ },
+ {
+  "id": "spirobranchia-hairy_squid",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14552,
+  "verts": 7467
+ },
+ {
+  "id": "spirobranchia-heart_lung_frill",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14341,
+  "verts": 7385
+ },
+ {
+  "id": "spirobranchia-hood_strap",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18887,
+  "verts": 9666
+ },
+ {
+  "id": "spirobranchia-horn_gill",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5186,
+  "verts": 2703
+ },
+ {
+  "id": "spirobranchia-loose_double_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11332,
+  "verts": 5833
+ },
+ {
+  "id": "spirobranchia-molluscal_heart",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14088,
+  "verts": 7254
+ },
+ {
+  "id": "spirobranchia-moth",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9911,
+  "verts": 5143
+ },
+ {
+  "id": "spirobranchia-mouth_shell",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4205,
+  "verts": 2217
+ },
+ {
+  "id": "spirobranchia-scallop",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6240,
+  "verts": 3257
+ },
+ {
+  "id": "spirobranchia-side_scallop",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4520,
+  "verts": 2373
+ },
+ {
+  "id": "spirobranchia-spikey_double_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11782,
+  "verts": 6065
+ },
+ {
+  "id": "spirobranchia-spikey_lung_dog",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 16996,
+  "verts": 8743
+ },
+ {
+  "id": "spirobranchia-spiral_gills",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 3759,
+  "verts": 1976
+ },
+ {
+  "id": "spirobranchia-spiral_horns_hood",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15073,
+  "verts": 7746
+ },
+ {
+  "id": "spirobranchia-turned_wings",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7417,
+  "verts": 3852
+ },
+ {
+  "id": "spirobranchia-ziggle_shell",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5002,
+  "verts": 2616
+ },
+ {
+  "id": "spumellaria-big_four_branch",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8861,
+  "verts": 5096
+ },
+ {
+  "id": "spumellaria-clowns_with_exposed_nodule",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6295,
+  "verts": 3328
+ },
+ {
+  "id": "spumellaria-clowns_with_thorns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 4821,
+  "verts": 2591
+ },
+ {
+  "id": "spumellaria-cubic",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17148,
+  "verts": 9214
+ },
+ {
+  "id": "spumellaria-cutaway",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10144,
+  "verts": 5458
+ },
+ {
+  "id": "spumellaria-double_clown",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5360,
+  "verts": 2881
+ },
+ {
+  "id": "spumellaria-double_cone",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5867,
+  "verts": 3141
+ },
+ {
+  "id": "spumellaria-double_cone_with_walls",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 8936,
+  "verts": 4963
+ },
+ {
+  "id": "spumellaria-knives_on_ends",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 6704,
+  "verts": 3581
+ },
+ {
+  "id": "spumellaria-octohedral_with_sprouts_and_nodule",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10923,
+  "verts": 6189
+ },
+ {
+  "id": "spumellaria-spikes_on_domes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10502,
+  "verts": 5787
+ },
+ {
+  "id": "spumellaria-spikey_hex_lattice",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 19901,
+  "verts": 10715
+ },
+ {
+  "id": "spumellaria-triangle_with_spikes",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15791,
+  "verts": 8442
+ },
+ {
+  "id": "spumellaria-triangles",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14721,
+  "verts": 7836
+ },
+ {
+  "id": "spumellaria-whiffle_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 18296,
+  "verts": 9446
+ },
+ {
+  "id": "stephoidea-crown",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 7489,
+  "verts": 4290
+ },
+ {
+  "id": "stephoidea-double_pincers",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 5995,
+  "verts": 3472
+ },
+ {
+  "id": "stephoidea-egg_with_cylinder",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11980,
+  "verts": 6227
+ },
+ {
+  "id": "stephoidea-egg_with_eight_section_trellis",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17038,
+  "verts": 8978
+ },
+ {
+  "id": "stephoidea-egg_with_sprouting_cube",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 15183,
+  "verts": 8463
+ },
+ {
+  "id": "stephoidea-eight_way_gazebo",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9638,
+  "verts": 5455
+ },
+ {
+  "id": "stephoidea-gazebo_with_horns",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12407,
+  "verts": 7018
+ },
+ {
+  "id": "stephoidea-gazebo_with_top_star",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12402,
+  "verts": 6856
+ },
+ {
+  "id": "stephoidea-lettuce",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 12888,
+  "verts": 7232
+ },
+ {
+  "id": "stephoidea-magenta_face_with_yellow_dots",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13811,
+  "verts": 7765
+ },
+ {
+  "id": "stephoidea-space_gazebo",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10152,
+  "verts": 5716
+ },
+ {
+  "id": "stephoidea-sprouting_gazebo",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 11737,
+  "verts": 6632
+ },
+ {
+  "id": "thalamophora-alternating_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 17008,
+  "verts": 8834
+ },
+ {
+  "id": "thalamophora-deep_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13903,
+  "verts": 7139
+ },
+ {
+  "id": "thalamophora-double_curve_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 10255,
+  "verts": 5327
+ },
+ {
+  "id": "thalamophora-horn_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 9015,
+  "verts": 4725
+ },
+ {
+  "id": "thalamophora-scalloped_shallow_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 14913,
+  "verts": 7829
+ },
+ {
+  "id": "thalamophora-spikes_on_shallow_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13222,
+  "verts": 6951
+ },
+ {
+  "id": "thalamophora-ziggle_spiral",
+  "worst": 0,
+  "worstFrame": 0,
+  "mean": 0,
+  "tris": 13994,
+  "verts": 7207
+ }
+]
