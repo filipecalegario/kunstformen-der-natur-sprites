@@ -4,6 +4,8 @@ Os 330 recortes das *Kunstformen der Natur* de Ernst Haeckel publicados por Scot
 
 O visualizador tem três modos: **Ambientes** (quatro habitats onde os exemplares vivem como indivíduos: mar aberto, fundo do mar, lagoa e chão da mata), **Pranchas** (as figuras de cada grupo animadas sobre papel, como nas pranchas originais) e **Exemplar** (inspetor com as camadas de movimento, a malha, os campos geométricos e a exportação de folhas de sprites).
 
+A interface abre em inglês e tem um seletor EN/PT no cabeçalho; a escolha fica guardada no navegador e também pode vir na URL (`?lang=pt`). Os textos da interface estão em `web/js/i18n.js`; as descrições dos grupos e as notas dos exemplares em português saem de `tools/annotations.json` e as em inglês ficam em `web/data/text.en.json`.
+
 ## Como rodar
 
 ```sh
@@ -61,6 +63,7 @@ Todas as frequências são números inteiros de ciclos por laço, então qualque
 source/                 PNGs originais (não versionados; tools/fetch.sh)
 tools/build_assets.py   análise e campos geométricos
 tools/annotations.json  anotações por grupo e por exemplar
+web/data/text.en.json   grupos e notas em inglês
 tools/debug_fields.py   painéis de depuração dos campos
 tools/qa_folds.mjs      controle de dobras
 tools/bake_sprites.mjs  exportação em lote das folhas de sprites

@@ -6,6 +6,7 @@ import { Rig, LAYERS, describeLayers } from './motion.js';
 import { Background, Scene, HABITATS } from './world.js';
 import { Plate, platesOf } from './plate.js';
 import { spriteSheet, foldCheck, foldSnapshot, download } from './export.js';
+import { i18n } from './i18n.js';
 
 const $ = (s) => document.querySelector(s);
 const canvas = $('#stage');
@@ -15,6 +16,9 @@ const bg = new Background(gl);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const man = await (await fetch('data/specimens.json')).json();
+await i18n.load(man);
+const T = (...a) => i18n.t(...a);
+const G = (k) => ({ ...man.groups[k], ...i18n.group(k) });
 const byId = new Map(man.specimens.map((s) => [s.id, s]));
 const cache = new AssetCache(gl, man, 'tex', 80);
 const plates = platesOf(man);
@@ -85,7 +89,8 @@ function renderHabitats() {
     const b = document.createElement('button');
     b.className = 'hab';
     b.setAttribute('aria-pressed', k === scene.key);
-    b.innerHTML = `<b>${h.nome}</b><small>${h.sub}</small>`;
+    const [nome, sub] = i18n.hab(k);
+    b.innerHTML = `<b>${nome}</b><small>${sub}</small>`;
     b.onclick = () => { scene.setHabitat(k); scene.populate(W, H); state.habitat = k; setMode('ambiente', k); };
     box.appendChild(b);
   }
@@ -100,7 +105,7 @@ canvas.addEventListener('pointermove', (e) => {
     const cap = $('#caption');
     if (hit) {
       cap.hidden = false;
-      const g = man.groups[hit.a.sp.group];
+      const g = G(hit.a.sp.group);
       cap.innerHTML = `<b>${hit.a.sp.name}</b><span>${g.nome}</span>`;
       cap.style.left = `${hit.sx}px`; cap.style.top = `${hit.sy + hit.r * 0.9}px`;
     } else cap.hidden = true;
@@ -122,13 +127,17 @@ canvas.addEventListener('click', (e) => {
 // pranchas
 
 const sel = $('#plate-sel');
-plates.forEach((p, i) => {
-  const o = document.createElement('option');
-  o.value = i;
-  const g = man.groups[p.group];
-  o.textContent = `${i + 1}. ${g.nome}${p.pages > 1 ? ` (${p.page + 1} de ${p.pages})` : ''}`;
-  sel.appendChild(o);
-});
+function fillPlates() {
+  sel.innerHTML = '';
+  plates.forEach((p, i) => {
+    const o = document.createElement('option');
+    o.value = i;
+    o.textContent = `${i + 1}. ${G(p.group).nome}${p.pages > 1 ? ` (${T('plate.page', p.page + 1, p.pages)})` : ''}`;
+    sel.appendChild(o);
+  });
+  sel.value = state.plate;
+}
+fillPlates();
 sel.onchange = () => setMode('prancha', +sel.value);
 $('#plate-prev').onclick = () => setMode('prancha', (state.plate - 1 + plates.length) % plates.length);
 $('#plate-next').onclick = () => setMode('prancha', (state.plate + 1) % plates.length);
@@ -137,11 +146,15 @@ function openPlate() {
   const p = plates[state.plate];
   plate = new Plate(p, cache);
   sel.value = state.plate;
-  const g = man.groups[p.group];
-  $('.plate-no').textContent = `Prancha ${state.plate + 1}`;
+  plateText();
+  layoutPlate();
+}
+function plateText() {
+  const p = plates[state.plate];
+  const g = G(p.group);
+  $('.plate-no').textContent = T('plate.no', state.plate + 1);
   $('.plate-name').textContent = g.nome + (p.pages > 1 ? ` (${p.page + 1})` : '');
   $('.plate-taxon').textContent = g.taxon;
-  layoutPlate();
 }
 function layoutPlate() {
   plate.layout(W, H, Math.min(190, H * 0.22), 80);
@@ -149,7 +162,7 @@ function layoutPlate() {
   figs.innerHTML = '';
   for (const it of plate.items) {
     const s = document.createElement('span');
-    s.textContent = `Fig. ${it.fig}`;
+    s.textContent = T('fig', it.fig);
     s.style.left = `${it.x}px`; s.style.top = `${it.y + it.cell * 0.43}px`;
     figs.appendChild(s);
   }
@@ -162,7 +175,8 @@ const thumbs = $('.thumbs');
 function renderGallery(filter = '') {
   const f = filter.trim().toLowerCase();
   thumbs.innerHTML = '';
-  for (const [g, info] of Object.entries(man.groups)) {
+  for (const g of Object.keys(man.groups)) {
+    const info = G(g);
     const list = man.specimens.filter((s) => s.group === g && (!f || s.name.includes(f) || info.nome.toLowerCase().includes(f) || g.includes(f)));
     if (!list.length) continue;
     const h = document.createElement('h4');
@@ -188,60 +202,53 @@ function markCurrent() {
 $('#filter').addEventListener('input', (e) => renderGallery(e.target.value));
 renderGallery();
 
-const PROFILE_PT = {
-  radiolario: 'esqueleto rígido de radiolário', radiolario_macio: 'radiolário de pseudópodes macios',
-  colonia_radiolario: 'colônia gelatinosa', larva: 'larva ciliada', foraminifero: 'concha de câmaras',
-  diatomacea: 'frústula de vidro', desmidia: 'célula de parede rígida', pediastrum: 'colônia de células',
-  medusa: 'medusa: umbrela e tentáculos', sifonoforo: 'colônia flutuante', sifonoforo_pendente: 'colônia pendente',
-  ascidia: 'colônia filtradora', ascidia_ramos: 'colônia com ramos', briozoario: 'colônia de lofóforos',
-  teca: 'teca rígida', teca_bracos: 'teca com braços', pedunculado: 'colônia em pedúnculo',
-  pedunculado_seco: 'haste terrestre ao vento', liquen_ereto: 'líquen ereto', liquen_folhoso: 'líquen folhoso',
-  esporangio: 'esporângio', plasmodio: 'plasmódio pulsante', flagelado: 'células flageladas', ameba: 'amebas',
-  lesma: 'lesma rastejante', verme: 'verme ondulante', verme_lento: 'fio que serpenteia', cadeia: 'cadeia de células',
-  plano: 'corpo achatado', corte: 'corte anatômico', estrela: 'estrela de braços', cesta: 'estrela-cesta',
-  ourico: 'ouriço', espinho: 'espinho articulado', concha: 'concha bivalve',
-};
-const HAB_PT = { pelagico: 'mar aberto', bentos: 'fundo do mar', agua_doce: 'lagoa', bosque: 'chão da mata' };
 
 function openSpecimen(sp) {
   state.specimen = sp;
   rig = new Rig(sp, 1);
   asset = cache.get(sp);
   state.time = 0;
-  const g = man.groups[sp.group];
-  $('.sp-name').textContent = sp.name;
-  $('.sp-group').textContent = `${g.nome}, ${g.taxon}`;
-  $('.sp-note').textContent = sp.nota || g.desc;
-  const facts = [
-    ['movimento', PROFILE_PT[sp.profile] || sp.profile],
-    ['habitat', HAB_PT[sp.habitat]],
-    ['simetria', sp.sym.strength > 0.06 ? `${sp.sym.n} vezes` : 'irregular'],
-    ['partes', sp.comps.length === 1 ? 'um corpo' : `${sp.comps.length} corpos`],
-    ['laço', `${rig.cfg.T} s`],
-  ];
-  $('.sp-facts').innerHTML = facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
-  const active = describeLayers(rig.cfg);
-  $('.layers').innerHTML = '';
-  LAYERS.forEach(([key, label], bit) => {
-    const l = document.createElement('label');
-    const on = active.includes(key);
-    l.className = on ? '' : 'off';
-    l.innerHTML = `<input type="checkbox" ${on ? '' : 'disabled'} ${(state.layers >> bit) & 1 ? 'checked' : ''}> ${label}`;
-    l.querySelector('input').onchange = (e) => { state.layers = e.target.checked ? state.layers | (1 << bit) : state.layers & ~(1 << bit); };
-    $('.layers').appendChild(l);
-  });
-  asset.ready.then(() => {
-    $('#export-msg').textContent = `${asset.nVert} vértices, ${asset.nTri} triângulos`;
-  });
+  renderPanel();
   markCurrent();
   const btn = thumbs.querySelector(`button[data-id="${CSS.escape(sp.id)}"]`);
   btn?.scrollIntoView({ block: 'nearest' });
   history.replaceState(null, '', `#exemplar/${sp.id}`);
 }
 
-$('#play').onclick = () => { state.playing = !state.playing; $('#play').textContent = state.playing ? 'Pausar' : 'Tocar'; };
+function renderPanel() {
+  const sp = state.specimen;
+  const g = G(sp.group);
+  $('.sp-name').textContent = sp.name;
+  $('.sp-group').textContent = `${g.nome}, ${g.taxon}`;
+  $('.sp-note').textContent = i18n.note(sp.id) || g.desc;
+  const facts = [
+    [T('fact.motion'), i18n.profile(sp.profile)],
+    [T('fact.habitat'), i18n.hab(sp.habitat)[2]],
+    [T('fact.sym'), sp.sym.strength > 0.06 ? T('sym.n', sp.sym.n) : T('sym.none')],
+    [T('fact.parts'), sp.comps.length === 1 ? T('parts.one') : T('parts.n', sp.comps.length)],
+    [T('fact.loop'), `${rig.cfg.T} s`],
+  ];
+  $('.sp-facts').innerHTML = facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
+  const active = describeLayers(rig.cfg);
+  $('.layers').innerHTML = '';
+  LAYERS.forEach(([key], bit) => {
+    const l = document.createElement('label');
+    const on = active.includes(key);
+    l.className = on ? '' : 'off';
+    l.innerHTML = `<input type="checkbox" ${on ? '' : 'disabled'} ${(state.layers >> bit) & 1 ? 'checked' : ''}> ${i18n.layer(key)}`;
+    l.querySelector('input').onchange = (e) => { state.layers = e.target.checked ? state.layers | (1 << bit) : state.layers & ~(1 << bit); };
+    $('.layers').appendChild(l);
+  });
+  const a = asset;
+  a.ready.then(() => {
+    if (a === asset) $('#export-msg').textContent = T('mesh', a.nVert, a.nTri);
+  });
+}
+
+const playLabel = () => ($('#play').textContent = T(state.playing ? 'pause' : 'play'));
+$('#play').onclick = () => { state.playing = !state.playing; playLabel(); };
 $('#scrub').addEventListener('input', (e) => {
-  state.playing = false; $('#play').textContent = 'Tocar';
+  state.playing = false; playLabel();
   state.time = +e.target.value * rig.cfg.T;
 });
 $('#speed').value = state.speed;
@@ -251,12 +258,12 @@ $('#folds').onchange = (e) => (state.folds = e.target.checked);
 $('#fieldview').onchange = (e) => (state.fieldView = +e.target.value);
 $('#export').onclick = async () => {
   const b = $('#export'), msg = $('#export-msg');
-  b.disabled = true; msg.textContent = 'Renderizando quadros…';
+  b.disabled = true; msg.textContent = T('rendering');
   const sp = state.specimen;
   const { canvas: atlas, meta } = await spriteSheet(man, sp, { frames: +$('#frames').value, cell: +$('#cell').value, layers: state.layers });
   download(`${sp.id}.png`, atlas);
   download(`${sp.id}.json`, JSON.stringify(meta, null, 2));
-  msg.textContent = `Baixado: ${meta.frames} quadros em ${meta.cols}×${meta.rows}, laço de ${meta.loopSeconds} s.`;
+  msg.textContent = T('downloaded', meta.frames, meta.cols, meta.rows, meta.loopSeconds);
   b.disabled = false;
 };
 
@@ -322,6 +329,25 @@ window.KDN = {
   folds: (id, frames = 24, cell = 256) => foldCheck(man, byId.get(id), { frames, cell }),
   foldSnap: (id, ph, cell = 400, layers) => foldSnapshot(man, byId.get(id), ph, cell, { layers }),
 };
+
+// --------------------------------------------------------------------------
+// idioma
+
+function refreshLanguage() {
+  i18n.apply();
+  playLabel();
+  renderHabitats();
+  fillPlates();
+  if (plate) { plateText(); layoutPlate(); }
+  renderGallery($('#filter').value);
+  if (state.specimen && rig) renderPanel();
+  $('#caption').hidden = true;
+}
+document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => {
+  if (b.dataset.lang !== i18n.lang) { i18n.set(b.dataset.lang); refreshLanguage(); }
+}));
+i18n.apply();
+playLabel();
 
 fromHash();
 requestAnimationFrame(frame);

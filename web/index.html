@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Formas vivas: Kunstformen der Natur em movimento</title>
+<title>Living Forms: Kunstformen der Natur in motion</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -11,21 +11,27 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cg fill=%22none%22 stroke=%22%23c9a24a%22 stroke-width=%222%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%226%22/%3E%3Cpath d=%22M16 2v8M16 22v8M2 16h8M22 16h8M6 6l5 5M21 21l5 5M26 6l-5 5M11 21l-5 5%22/%3E%3C/g%3E%3C/svg%3E">
 </head>
 <body data-mode="ambiente">
-<canvas id="stage" aria-label="Cena animada"></canvas>
+<canvas id="stage" data-i18n-attr="aria-label:aria.stage"></canvas>
 
 <header class="mast">
-  <h1><span class="t1">Formas vivas</span><span class="t2">as Kunstformen der Natur de Ernst Haeckel, deformadas para viver</span></h1>
-  <nav class="modes" aria-label="Modos">
-    <button data-mode="ambiente" aria-pressed="true">Ambientes</button>
-    <button data-mode="prancha" aria-pressed="false">Pranchas</button>
-    <button data-mode="exemplar" aria-pressed="false">Exemplar</button>
-  </nav>
+  <h1><span class="t1" data-i18n="t1"></span><span class="t2" data-i18n="t2"></span></h1>
+  <div class="mast-right">
+    <nav class="modes" data-i18n-attr="aria-label:aria.modes">
+      <button data-mode="ambiente" aria-pressed="true" data-i18n="mode.ambiente"></button>
+      <button data-mode="prancha" aria-pressed="false" data-i18n="mode.prancha"></button>
+      <button data-mode="exemplar" aria-pressed="false" data-i18n="mode.exemplar"></button>
+    </nav>
+    <div class="lang" role="group" data-i18n-attr="aria-label:aria.lang">
+      <button data-lang="en" lang="en" title="English">EN</button>
+      <button data-lang="pt" lang="pt-BR" title="Português">PT</button>
+    </div>
+  </div>
 </header>
 
 <!-- Ambientes -->
-<section class="dock habitats only-ambiente" aria-label="Habitat">
+<section class="dock habitats only-ambiente" data-i18n-attr="aria-label:aria.habitat">
   <div class="hab-list"></div>
-  <button class="ghost" id="repopulate">Trocar os habitantes</button>
+  <button class="ghost" id="repopulate" data-i18n="repopulate"></button>
 </section>
 <div id="caption" hidden></div>
 
@@ -36,57 +42,55 @@
   <div class="plate-taxon"></div>
 </div>
 <div class="figs only-prancha"></div>
-<section class="dock plates only-prancha" aria-label="Escolher prancha">
-  <button class="ghost" id="plate-prev" aria-label="Prancha anterior">‹</button>
-  <select id="plate-sel" aria-label="Prancha"></select>
-  <button class="ghost" id="plate-next" aria-label="Próxima prancha">›</button>
+<section class="dock plates only-prancha" data-i18n-attr="aria-label:aria.plates">
+  <button class="ghost" id="plate-prev" data-i18n-attr="aria-label:aria.prev">‹</button>
+  <select id="plate-sel" data-i18n-attr="aria-label:aria.plate"></select>
+  <button class="ghost" id="plate-next" data-i18n-attr="aria-label:aria.next">›</button>
 </section>
 
 <!-- Exemplar -->
-<aside class="gallery only-exemplar" aria-label="Todos os exemplares">
-  <input type="search" id="filter" placeholder="Procurar por nome ou grupo" aria-label="Procurar">
+<aside class="gallery only-exemplar" data-i18n-attr="aria-label:aria.gallery">
+  <input type="search" id="filter" data-i18n-attr="placeholder:search;aria-label:aria.search">
   <div class="thumbs"></div>
 </aside>
-<aside class="panel only-exemplar" aria-label="Sobre o exemplar">
+<aside class="panel only-exemplar" data-i18n-attr="aria-label:aria.panel">
   <h2 class="sp-name"></h2>
   <p class="sp-group"></p>
   <p class="sp-note"></p>
   <dl class="sp-facts"></dl>
 
-  <h3>Tempo</h3>
+  <h3 data-i18n="h.time"></h3>
   <div class="row">
-    <button id="play" class="ghost">Pausar</button>
-    <input type="range" id="scrub" min="0" max="1" step="0.001" value="0" aria-label="Posição no laço">
+    <button id="play" class="ghost"></button>
+    <input type="range" id="scrub" min="0" max="1" step="0.001" value="0" data-i18n-attr="aria-label:aria.scrub">
   </div>
-  <label class="row">Velocidade <input type="range" id="speed" min="0.1" max="2" step="0.05" value="1"></label>
+  <label class="row"><span data-i18n="speed"></span> <input type="range" id="speed" min="0.1" max="2" step="0.05" value="1"></label>
 
-  <h3>Camadas de movimento</h3>
+  <h3 data-i18n="h.layers"></h3>
   <div class="layers"></div>
 
-  <h3>Ver por dentro</h3>
-  <label class="row"><input type="checkbox" id="wire"> Malha</label>
-  <label class="row"><input type="checkbox" id="folds"> Dobras (triângulos invertidos em vermelho)</label>
-  <label class="row">Campo
+  <h3 data-i18n="h.inside"></h3>
+  <label class="row"><input type="checkbox" id="wire"> <span data-i18n="wire"></span></label>
+  <label class="row"><input type="checkbox" id="folds"> <span data-i18n="folds"></span></label>
+  <label class="row"><span data-i18n="field"></span>
     <select id="fieldview">
-      <option value="0">nenhum</option>
-      <option value="1">distância geodésica à raiz</option>
-      <option value="2">ângulo de origem do membro</option>
-      <option value="3">posição no esqueleto</option>
-      <option value="4">espessura</option>
-      <option value="5">flexibilidade</option>
+      <option value="0" data-i18n="field.0"></option>
+      <option value="1" data-i18n="field.1"></option>
+      <option value="2" data-i18n="field.2"></option>
+      <option value="3" data-i18n="field.3"></option>
+      <option value="4" data-i18n="field.4"></option>
+      <option value="5" data-i18n="field.5"></option>
     </select>
   </label>
 
-  <h3>Exportar</h3>
-  <label class="row">Quadros <select id="frames"><option>24</option><option selected>48</option><option>72</option><option>96</option></select></label>
-  <label class="row">Célula <select id="cell"><option>128</option><option selected>256</option><option>384</option><option>512</option></select> px</label>
-  <div class="row"><button id="export" class="solid">Baixar folha de sprites</button></div>
+  <h3 data-i18n="h.export"></h3>
+  <label class="row"><span data-i18n="frames"></span> <select id="frames"><option>24</option><option selected>48</option><option>72</option><option>96</option></select></label>
+  <label class="row"><span data-i18n="cell"></span> <select id="cell"><option>128</option><option selected>256</option><option>384</option><option>512</option></select> px</label>
+  <div class="row"><button id="export" class="solid" data-i18n="export"></button></div>
   <p class="hint" id="export-msg"></p>
 </aside>
 
-<footer class="credit">
-  Desenhos de Ernst Haeckel (publicados de 1899 a 1904, domínio público). Canais alfa de <a href="https://draves.org/pix/kdn/">Scott Draves</a>, CC BY-SA. Animação derivada sob a mesma licença.
-</footer>
+<footer class="credit" data-i18n="credit" data-i18n-html></footer>
 
 <script type="module" src="js/main.js"></script>
 </body>
